@@ -29,7 +29,7 @@ Statistics for biology_score <br>
 Name: biology_score, dtype: float64
 
 
-## Questions
+## Questions & Questions_2
 Stores almost all functions used in the **Main**
 ### statistics
 Creates a TXT file with short statistical summary for chosen column. Contains number of values, max,min, mean, standard deviation, 25% , 50% (median), 75%. Also works for entire file.
@@ -42,6 +42,23 @@ Returns all information about 3 smallest or largest values in the selected colum
 
 ### numeric_columns_list
 Makes a list of names of columns that contain only numeric values. Columns with str,bool etc are excluded. 
+
+### mean_score_male_female
+Counts mean score for selected subject, returns TXT file with mean values for male and female students, also counts number of members for each group. <br>
+e.g. average scores for history: <br>
+
+Mean scores for male and female students in history_score:
+| Gender | Mean Score |
+| :--- | ---: |
+| `female` | 80.50 |
+| `male` | 80.17 |
+
+Count of scores for male and female students in history_score:
+| Gender | Count |
+| :--- | ---: |
+| `female` | 1002 |
+| `male` | 998 |
+
 
 ## Messeges & Messeges_2
 Contains functions for most of the messages returning in terminal during running
