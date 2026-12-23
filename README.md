@@ -2,7 +2,7 @@
 
 # DATA
 Data in the repo: Dataset that stores information about the performance of senior students of a (very large) fictional high school at the end of their final semester.One row contains grades and personal details of each student.
-Source: https://www.kaggle.com/datasets/mexwell/student-scores 
+Source: https://www.kaggle.com/datasets/mexwell/student-scores <br>
 **NOTE: almost any numeric data in CSV can be used for analysis**
 
 # FILES & FUNCTIONS
@@ -52,19 +52,20 @@ Contains functions for building each plot.
  Works only when some columns contain 'score' in their name, otherwise stops the run. Makes a histogram of achivements for selected subject, returns result as PNG. Answers the question **How achievements in chosen subject are distributed through the students?**
 
  ### boxplot_job
- Works only when some columns contain 'score' in their name, otherwise stops the run. Makes a histogram of achivements for selected subject, returns result as PNG. Answers the question **Is there any difference between achivements of students and their employment?**
- Answer: looks like there is no difference due to the fact that data is widespread and means of each group (employed and unemployed) are quite similar.
+ Works only when some columns contain 'score' in their name, otherwise stops the run. Makes a histogram of achivements for selected subject, returns result as PNG. Answers the question <br>
+ **Is there any difference between achivements of students and their employment?**<br>
+**Answer:** looks like there is no difference due to the fact that data is widespread and means of each group (employed and unemployed) are quite similar.
 
 ### WHAT TO IMROVE
--- some fragments in different functions are repeated and can be replaced with another simple function
--- code is quite nested and can be simplified overall
--- a lot of functions for general and more specific analysis can be added
+-- some fragments in different functions are repeated and can be replaced with another simple function <br>
+-- code is quite nested and can be simplified overall <br>
+-- a lot of functions for general and more specific analysis can be added 
 
 ### HOW TO RUN
 
-git clone https://github.com/tetiana-nalyvkina/final_project.git \n
-cd final_project/ \n
-python3 scripts/main.py \n\n
+git clone https://github.com/tetiana-nalyvkina/final_project.git <br>
+cd final_project/ <br>
+python3 scripts/main.py <br>
 
 **If 'there is no CSV file', but you see it in folder - check your current dirrectory! It must be final_project/**
 
