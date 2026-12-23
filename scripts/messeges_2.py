@@ -34,3 +34,15 @@ def scatter_plot_messege():
             return
         else:
             print("Please enter 'yes' or 'no'")
+
+def gender_mean_score_messege():
+    from questions_2 import mean_score_male_female
+    while True:
+        print("Do you want to calculate the mean score for male and female students? (yes/no)")
+        response = input().strip().lower()
+        if response =="yes" or response == "y":
+            mean_score_male_female()
+        elif response == "no" or response == "n":
+            return
+        else:
+            print("Please enter 'yes' or 'no'")
