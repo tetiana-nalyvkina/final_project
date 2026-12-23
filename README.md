@@ -11,7 +11,7 @@ Source: https://www.kaggle.com/datasets/mexwell/student-scores <br>
 Opens your file if present
 Otherwise writes you a friendly message
 
-## Explore
+## Explore (Q1)
 ### explore_data
 Creates short summary in TXT file with shape, data types, first 10 rows of the dataframe, missing values and gives an example of categories for one random column <br>
 e.g. summary for biology_score column:<br>
@@ -37,13 +37,13 @@ Creates a TXT file with short statistical summary for chosen column. Contains nu
 ### sorting
 Performs ascendent or descendent sorting of entire data by one selected numeric category. Returns result as TXT.
   
-### top_3 
+### top_3 (Q2)
 Returns all information about 3 smallest or largest values in the selected column. Returns result as TXT.
 
 ### numeric_columns_list
 Makes a list of names of columns that contain only numeric values. Columns with str,bool etc are excluded. 
 
-### mean_score_male_female
+### mean_score_male_female (Q3)
 Counts mean score for selected subject, returns TXT file with mean values for male and female students, also counts number of members for each group. <br>
 e.g. average scores for history: <br>
 
