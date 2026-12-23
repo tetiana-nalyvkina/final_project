@@ -74,6 +74,13 @@ Contains functions for building each plot.
  **Is there any difference between achivements of students and their employment?**<br>
 **Answer:** looks like there is no difference due to the fact that data is widespread and means of each group (employed and unemployed) are quite similar.
 
+### bar_chart
+Builds a bar chart about averege score per subject, returns a png in 'results'
+
+### scatter_plot
+Builds a scatter-plot about dependence between days when student was absent and number of self-study hours per week, returns a png in 'results'
+
+
 # WHAT TO IMROVE
 -- some fragments in different functions are repeated and can be replaced with another simple function <br>
 -- code is quite nested and can be simplified overall <br>
