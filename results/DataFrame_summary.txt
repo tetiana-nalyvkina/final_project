@@ -1,0 +1,59 @@
+Shape of the DataFrame: (2000, 17)
+Data types in columns:
+id                            int64
+first_name                      str
+last_name                       str
+email                           str
+gender                          str
+part_time_job                  bool
+absence_days                  int64
+extracurricular_activities     bool
+weekly_self_study_hours       int64
+career_aspiration               str
+math_score                    int64
+history_score                 int64
+physics_score                 int64
+chemistry_score               int64
+biology_score                 int64
+english_score                 int64
+geography_score               int64
+dtype: object
+
+First 10 rows of the DataFrame:
+   id first_name  last_name                                  email  gender  part_time_job  absence_days  extracurricular_activities  weekly_self_study_hours   career_aspiration  math_score  history_score  physics_score  chemistry_score  biology_score  english_score  geography_score
+0   1       Paul      Casey         paul.casey.1@gslingacademy.com    male          False             3                       False                       27              Lawyer          73             81             93               97             63             80               87
+1   2   Danielle   Sandoval  danielle.sandoval.2@gslingacademy.com  female          False             2                       False                       47              Doctor          90             86             96              100             90             88               90
+2   3       Tina    Andrews       tina.andrews.3@gslingacademy.com  female          False             9                        True                       13  Government Officer          81             97             95               96             65             77               94
+3   4       Tara      Clark         tara.clark.4@gslingacademy.com  female          False             5                       False                        3              Artist          71             74             88               80             89             63               86
+4   5    Anthony     Campos     anthony.campos.5@gslingacademy.com    male          False             5                       False                       10             Unknown          84             77             65               65             80             74               76
+5   6      Kelly       Wade         kelly.wade.6@gslingacademy.com  female          False             2                       False                       26             Unknown          93            100             67               78             72             80               84
+6   7    Anthony      Smith      anthony.smith.7@gslingacademy.com    male          False             3                        True                       23   Software Engineer          99             96             97               73             88             76               64
+7   8     George      Short       george.short.8@gslingacademy.com    male           True             2                        True                       34   Software Engineer          95             95             82               63             84             70               85
+8   9    Stanley  Gutierrez  stanley.gutierrez.9@gslingacademy.com    male          False             6                       False                       25             Unknown          94             68             94               85             81             74               72
+9  10     Audrey    Simpson    audrey.simpson.10@gslingacademy.com  female          False             3                        True                       18             Teacher          98             69             88               71             67             71               73
+
+Missing values in each column:
+id                            0
+first_name                    0
+last_name                     0
+email                         0
+gender                        0
+part_time_job                 0
+absence_days                  0
+extracurricular_activities    0
+weekly_self_study_hours       0
+career_aspiration             0
+math_score                    0
+history_score                 0
+physics_score                 0
+chemistry_score               0
+biology_score                 0
+english_score                 0
+geography_score               0
+dtype: int64
+
+Example of unique categories (int,math_score):
+[ 73  90  81  71  84  93  99  95  94  98  65  80  66  96  92  86 100  57
+  89  50  87  64  79  82  88  70  77  85  97  54  76  91  83  62  61  51
+  75  60  68  78  45  43  55  69  41  49  46  63  52  59  53  44  72  74
+  56  48  67  42  58  40  47]

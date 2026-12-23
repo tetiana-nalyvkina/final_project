@@ -1,0 +1,11 @@
+Statistics for biology_score
+
+count    2000.00
+mean       79.58
+std        13.72
+min        30.00
+25%        69.00
+50%        81.00
+75%        91.00
+max       100.00
+Name: biology_score, dtype: float64

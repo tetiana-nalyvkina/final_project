@@ -1,39 +1,59 @@
 **Oral exam date:** 18 December
 
-### DATA
+# DATA
 Data in the repo: Dataset that stores information about the performance of senior students of a (very large) fictional high school at the end of their final semester.One row contains grades and personal details of each student.
 Source: https://www.kaggle.com/datasets/mexwell/student-scores 
 **NOTE: almost any numeric data in CSV can be used for analysis**
 
-### FILES & FUNCTIONS
+# FILES & FUNCTIONS
 
 ## Load_data
 Opens your file if present
 Otherwise writes you a friendly message
 
 ## Explore
-# explore_data
+### explore_data
 Creates short summary in TXT file with shape, data types, first 10 rows of the dataframe, missing values and gives an example of categories for one random column
+e.g. summary for biology_score column:\n
+Statistics for biology_score
+
+count    2000.00
+mean       79.58
+std        13.72
+min        30.00
+25%        69.00
+50%        81.00
+75%        91.00
+max       100.00
+Name: biology_score, dtype: float64
+
 
 ## Questions
 Stores almost all functions used in the **Main**
-# statistics
+### statistics
 Creates a TXT file with short statistical summary for chosen column. Contains number of values, max,min, mean, standard deviation, 25% , 50% (median), 75%. Also works for entire file.
 
-# sorting
+### sorting
 Performs ascendent or descendent sorting of entire data by one selected numeric category. Returns result as TXT.
   
-# top_3 
+### top_3 
 Returns all information about 3 smallest or largest values in the selected column. Returns result as TXT.
 
-# numeric_columns_list
+### numeric_columns_list
 Makes a list of names of columns that contain only numeric values. Columns with str,bool etc are excluded. 
 
-## Messeges
+## Messeges & Messeges_2
 Contains functions for most of the messages returning in terminal during running
 
 ## Plots
-Contains only **histogram_of_selected_subject** function. Works only when some columns contain 'score' in their name, otherwise stops the run. Makes a histogram of achivements for selected subject, returns result as PNG. Answers the question **How achievements in chosen subject are distributed through the students?**
+Contains functions for building each plot.
+
+### histogram_of_selected_subject
+ Works only when some columns contain 'score' in their name, otherwise stops the run. Makes a histogram of achivements for selected subject, returns result as PNG. Answers the question **How achievements in chosen subject are distributed through the students?**
+
+ ### boxplot_job
+ Works only when some columns contain 'score' in their name, otherwise stops the run. Makes a histogram of achivements for selected subject, returns result as PNG. Answers the question **Is there any difference between achivements of students and their employment?**
+ Answer: looks like there is no difference due to the fact that data is widespread and means of each group (employed and unemployed) are quite similar.
 
 ### WHAT TO IMROVE
 -- some fragments in different functions are repeated and can be replaced with another simple function
@@ -42,9 +62,9 @@ Contains only **histogram_of_selected_subject** function. Works only when some c
 
 ### HOW TO RUN
 
-git clone https://github.com/tetiana-nalyvkina/final_project.git
-cd final_project/
-python3 scripts/main.py
+git clone https://github.com/tetiana-nalyvkina/final_project.git \n
+cd final_project/ \n
+python3 scripts/main.py \n\n
 
 **If 'there is no CSV file', but you see it in folder - check your current dirrectory! It must be final_project/**
 
