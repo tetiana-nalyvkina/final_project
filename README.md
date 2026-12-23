@@ -16,6 +16,8 @@ Otherwise writes you a friendly message
 Creates short summary in TXT file with shape, data types, first 10 rows of the dataframe, missing values and gives an example of categories for one random column <br>
 e.g. summary for biology_score column:<br>
 Statistics for biology_score <br>
+| Parameter | Value |
+| :--- | ---: |
 | count  | 2000.00 |
 | mean   |   79.58 |
 | std    |   13.72 |
