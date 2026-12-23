@@ -13,18 +13,17 @@ Otherwise writes you a friendly message
 
 ## Explore
 ### explore_data
-Creates short summary in TXT file with shape, data types, first 10 rows of the dataframe, missing values and gives an example of categories for one random column
-e.g. summary for biology_score column:\n
-Statistics for biology_score
-
-count    2000.00
-mean       79.58
-std        13.72
-min        30.00
-25%        69.00
-50%        81.00
-75%        91.00
-max       100.00
+Creates short summary in TXT file with shape, data types, first 10 rows of the dataframe, missing values and gives an example of categories for one random column <br>
+e.g. summary for biology_score column:<br>
+Statistics for biology_score <br>
+| count  | 2000.00 |
+| mean   |   79.58 |
+| std    |   13.72 |
+| min    |   30.00 |
+| 25%    |   69.00 |
+| 50%    |   81.00 |
+| 75%    |   91.00 |
+| max    |  100.00 |
 Name: biology_score, dtype: float64
 
 
@@ -56,12 +55,12 @@ Contains functions for building each plot.
  **Is there any difference between achivements of students and their employment?**<br>
 **Answer:** looks like there is no difference due to the fact that data is widespread and means of each group (employed and unemployed) are quite similar.
 
-### WHAT TO IMROVE
+# WHAT TO IMROVE
 -- some fragments in different functions are repeated and can be replaced with another simple function <br>
 -- code is quite nested and can be simplified overall <br>
 -- a lot of functions for general and more specific analysis can be added 
 
-### HOW TO RUN
+# HOW TO RUN
 
 git clone https://github.com/tetiana-nalyvkina/final_project.git <br>
 cd final_project/ <br>
